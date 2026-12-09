@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="shortcut icon" href="/shared/favicon.ico" type="image/x-icon" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/src/scss/index.scss" />
+    <meta name="author" content="Ibrahim Raimi" />
+    <script>
+      document.documentElement.className = "js";
+    </script>
+    <title>Inkwell intro — OGL</title>
+  </head>
+  <body class="loading">
+    <nav class="nav" aria-label="Site navigation">
+      <div class="nav__group">
+        <div class="nav__name" nav-anim>
+          Ibrahim <br />
+          Raimi
+        </div>
+
+        <div class="nav__desc" nav-anim>
+          Inkwell intro — OGL
+          <br />
+          <a
+            href="https://github.com/labs-by-ibrahim/inkwell-intro"
+            class="link link--metis"
+          >
+            GitHub
+          </a>
+        </div>
+      </div>
+    </nav>
+    <main class="stage">
+      <canvas class="webgl" id="gl"></canvas>
+
+      <div class="copy" id="copy">
+        <h1 class="copy__headline">
+          <span class="copy__line">
+            <span class="copy__word">The</span>
+            <span class="copy__word">future</span>
+            <span class="copy__word">is</span>
+            <span class="copy__word">built</span>
+            <span class="copy__word">on</span>
+          </span>
+          <span class="copy__line">
+            <span class="copy__word">Artificial</span>
+            <span class="copy__word">Intelligence.</span>
+          </span>
+        </h1>
+        <!-- <p class="copy__hint">Scroll to explore</p> -->
+      </div>
+    </main>
+    <script type="module" src="/src/js/index.js"></script>
+  </body>
+</html>
